@@ -1,0 +1,7 @@
+services:
+  rewardbot:
+    build: .
+    env_file: .env
+    volumes:
+      - ./:/app
+    command: ["bagstr", "--help"]

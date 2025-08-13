@@ -1,0 +1,11 @@
+mint: "REPLACE_WITH_BAGSTR_MINT"
+decimals: 9
+eligibility:
+  min_hold: 10000
+payouts:
+  max_recipients: 10000
+  chunk_size: 200
+  sleep_seconds_between_chunks: 1
+reports:
+  signer: "REPLACE_WITH_TREASURY_PUBKEY"
+  organization: "BAGSTR Labs"

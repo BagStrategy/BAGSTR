@@ -1,0 +1,5 @@
+{
+  "treasury_sol": "REPLACE_TREASURY_SOL_ADDRESS",
+  "rewards_pool_sol": "REPLACE_REWARDS_POOL_SOL_ADDRESS",
+  "trading_bankroll_sol": "REPLACE_TRADING_BANKROLL_SOL_ADDRESS"
+}
